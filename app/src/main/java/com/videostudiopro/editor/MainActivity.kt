@@ -67,7 +67,7 @@ class MainActivity : Activity() {
         root.addView(section)
 
         val previewBox = FrameLayout(this).apply {
-            background = rounded(Color.rgb(32, 35, 50), 18)
+            setBackground(rounded(Color.rgb(32, 35, 50), 18))
         }
 
         emptyPreview = TextView(this).apply {
